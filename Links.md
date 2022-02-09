@@ -259,11 +259,13 @@ www.informatik.uni-marburg.de/~rendel/hofer08polymorphic.pdf
 
 ## Books
 
-TAPL: http://newstar.rinet.ru/~goga/tapl/tapl.html
+* http://newstar.rinet.ru/~goga/tapl/tapl.html (TAPL)
 * http://podlodka.io/119
 * https://www.oreilly.com/library/view/parallel-and-concurrent/9781449335939/ch01.html
 * https://github.com/zeysh/docs-3
 * https://github.com/graninas/software-design-in-haskell
+* https://raw.githubusercontent.com/ontiyonke/book-1/master/%5BPROGRAMMING%5D%5BWorking%20Effectively.%20with%20Legacy%20Code%5D.pdf
+* http://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/INF551/course.pdf
 
 ## Podcasts
 
