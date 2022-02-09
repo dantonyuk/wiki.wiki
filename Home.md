@@ -1,3 +1,1 @@
-# Links
-
-[Links](links)
+Just a bunch of unrelated pages that I are useful only for me ;-)
