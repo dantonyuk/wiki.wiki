@@ -22,12 +22,18 @@ https://www.codewars.com/
 ## Security
 
 https://github.com/OWASP/CheatSheetSeries
+https://oshwiki.eu/wiki/Accident_investigation_techniques
+https://www.hillelwayne.com/post/stamping-on-eventstream/
 
 ## Design
 
 https://12factor.net/
 https://live13.livejournal.com/462582.html (Game design patterns)
 http://blog.cleancoder.com/uncle-bob/2019/06/16/ObjectsAndDataStructures.html
+
+## FP
+
+https://github.com/precog/matryoshka
 
 ## Dev Culture
 
@@ -52,11 +58,13 @@ https://codescene.io/about
 http://dtrace.org/blogs/dap/2019/05/22/visualizing-postgresql-vacuum-progress/
 http://www.craigkerstiens.com/2012/10/01/understanding-postgres-performance/
 https://wiki.postgresql.org/wiki/Don't_Do_This
+http://jepsen.io/analyses/postgresql-12.3
 
 ## Langs: Java
 
 https://www.yegor256.com/2016/04/12/java-annotations-are-evil.html
 https://dzone.com/articles/life-beyond-java-8
+https://shipilev.net/blog/2015/black-magic-method-dispatch/
 
 ### Java Security
 
@@ -71,6 +79,12 @@ https://habr.com/ru/company/luxoft/blog/272025/
 ### Java Concurrency
 
 https://github.com/code-review-checklists/java-concurrency
+https://stackoverflow.com/questions/461896/what-is-the-most-frequent-concurrency-issue-youve-encountered-in-java
+https://www.slideshare.net/alexmiller/java-concurrency-gotchas-3666977
+
+### Spring
+
+https://dataflow.spring.io/getting-started/
 
 ## Langs: Kotlin
 
@@ -79,8 +93,14 @@ https://phauer.com/2017/idiomatic-kotlin-best-practices/
 ## Langs: Rust
 
 https://doc.rust-lang.org/stable/rust-by-example/
+https://doc.rust-lang.org/book/
 https://blog.merigoux.fr/en/2019/04/16/verifying-rust.html
 https://christine.website/blog/how-i-start-rust-2020-03-15
+http://cglab.ca/~abeinges/blah/too-many-lists/book/README.html
+https://rust-leipzig.github.io/architecture/2016/12/20/idiomatic-trees-in-rust/
+https://rcoh.me/posts/rust-linked-list-basically-impossible/
+https://github.com/rust-lang/rustlings
+https://samtay.github.io/posts/first-foray-into-rust
 
 ## Lang: Haskell
 
@@ -122,6 +142,7 @@ https://github.com/cristaloleg/go-advice
 https://go-critic.github.io/
 https://bluxte.net/musings/2018/04/10/go-good-bad-ugly/
 http://devs.cloudimmunity.com/gotchas-and-common-mistakes-in-go-golang/
+https://yourbasic.org/golang/blueprint/
 
 ## Algorithms
 
@@ -139,6 +160,7 @@ https://simpleprogrammer.com/respecting-abstraction/
 https://softwareengineering.stackexchange.com/questions/134855/what-characteristics-or-features-make-code-maintainable?source=post_page---------------------------
 https://daedtech.com/5-things-ive-learned-in-20-years-of-programming
 https://stackoverflow.com/questions/137975/what-is-so-bad-about-singletons
+https://www.geeksforgeeks.org/software-engineering-coupling-and-cohesion/
 
 ## Git PR/Review CI/CD Culture
 
@@ -169,10 +191,11 @@ https://dzone.com/articles/humble-architects
 http://gameprogrammingpatterns.com/architecture-performance-and-games.html
 https://live13.livejournal.com/462582.html
 
-## OO sucks
+## OO (mostly sucks)
 
 https://developers.slashdot.org/story/19/07/22/0426201/is-object-oriented-programming-a-trillion-dollar-disaster
 https://medium.com/better-programming/object-oriented-programming-the-trillion-dollar-disaster-92a4b666c7c7
+https://www.pragmaticobjects.com/ (Elegant Objects adaptation)
 
 ## DB/SQL
 
@@ -202,6 +225,11 @@ https://zepworks.com/posts/faster-better-cheaper-and-re-architecture/
 https://www.thoughtworks.com/insights/blog/microservices-evolutionary-architecture
 https://www.clickittech.com/devops/microservices-vs-monolith/#4
 
+## Reactive
+
+https://www.reactivemanifesto.org/
+https://projectreactor.io/docs/core/release/reference/
+
 ## K8S & DevOps
 
 https://akomljen.com/kubernetes-service-mesh/
@@ -210,6 +238,16 @@ https://www.weave.works/blog/what-is-gitops-really
 https://habr.com/en/company/flant/ (blog)
 https://www.magalix.com/blog/magalix-kubernetes-101-series-0
 https://medium.com/tinder-engineering/tinders-move-to-kubernetes-cda2a6372f44
+
+## DevOps/DevSecOps/GitOps
+
+https://worklifenotes.com/2020/03/31/3-problems-with-gitops/
+https://deploy.live/blog/a-year-with-gitops-in-production/
+https://k9security.io/docs/guide-to-tagging-cloud-deployments/
+https://itnext.io/how-we-do-gitops-mettle-4cc771a6c029
+https://www.vladionescu.me/posts/scaling-containers-in-aws.html
+https://github.com/fluxcd/flux
+https://github.blog/2020-04-28-how-to-build-an-effective-devsecops-culture/
 
 ## AWS
 
@@ -235,6 +273,10 @@ http://podlodka.io/
 ## Tools
 
 https://www.hanselman.com/blog/ScottHanselmans2007UltimateDeveloperAndPowerUsersToolListForWindows.aspx
+
+## Vim
+
+https://gist.github.com/nifl/1178878
 
 ## Good Articles
 
@@ -275,12 +317,29 @@ https://www.manning.com/books/kafka-in-action
 
 https://github.com/mxssl/sre-interview-prep-guide
 
+## PDFs
+
+http://sosp.org/2001/papers/welsh.pdf
+https://info.lightbend.com/rs/558-NCX-702/images/COLL-ebook-Reactive-Microservices-Architecture.pdf
+https://doisinkidney.com/pdfs/purely-functional-data-structures-slides.pdf
+https://kavon.farvard.in/papers/pldi20-stacks.pdf
+
+## Youtube
+
+https://www.youtube.com/watch?v=aAb7hSCtvGw (How to Design a Good API)
+https://www.youtube.com/watch?v=HAnw168huqA (Think Fast, Talk Smart: Communication Techniques)
+https://www.youtube.com/watch?v=gfh-VCTwMw8 (Avoiding Microservice Megadisasters)
+https://www.youtube.com/watch?v=FeG41moU8Xk (Bartosz Milewsky & Oli Makhasoeva - Recursion schemes, categorically!)
+https://www.youtube.com/watch?v=2WjWg8_gzFM (Архитектура решений автоматизации Back-End на пальцах)
+
 ## Physics
 
 https://www.scottaaronson.com/democritus/lec9.html
 
-QM:
+### QM:
+
 https://thedeemon.livejournal.com/140306.html
+
 * Adam Becker, "What Is Real?: The Unfinished Quest for the Meaning of Quantum Physics", 2018
 * Sean Carroll, "Something Deeply Hidden: Quantum Worlds and the Emergence of Spacetime", 2019
 * David Deutsch, "The Fabric of Reality: The Science of Parallel Universes and Its Implications", 1997
