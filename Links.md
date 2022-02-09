@@ -80,6 +80,9 @@
 * https://github.com/code-review-checklists/java-concurrency
 * https://stackoverflow.com/questions/461896/what-is-the-most-frequent-concurrency-issue-youve-encountered-in-java
 * https://www.slideshare.net/alexmiller/java-concurrency-gotchas-3666977
+* https://www.javaspecialists.eu/talks/jfokus13/PhaserAndStampedLock.pdf
+* https://www.javaspecialists.eu/archive/Issue165-Starvation-with-ReadWriteLocks.html
+* https://www.javaspecialists.eu/archive/Issue215-StampedLock-Idioms.html
 
 ### Spring
 
@@ -125,6 +128,7 @@
 * https://github.com/milessabin/shapeless/wiki/Feature-overview:-shapeless-2.0.0
 * https://habr.com/en/company/golovachcourses/blog/256651/
 * https://medium.com/@olxc/the-evolution-of-a-scala-programmer-1b7a709fb71f
+* https://kubuszok.com/2019/io-monad-which-why-and-how/#other-attempts
 
 ## Lang: Python
 
@@ -160,6 +164,10 @@
 * https://daedtech.com/5-things-ive-learned-in-20-years-of-programming
 * https://stackoverflow.com/questions/137975/what-is-so-bad-about-singletons
 * https://www.geeksforgeeks.org/software-engineering-coupling-and-cohesion/
+* http://www.isys.uni-klu.ac.at/PDF/1995-0043-MHBM.pdf
+* https://www.geeksforgeeks.org/software-engineering-coupling-and-cohesion/
+* https://searchapparchitecture.techtarget.com/tip/The-basics-of-software-coupling-metrics-and-concepts
+
 
 ## Git PR/Review CI/CD Culture
 
