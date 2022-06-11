@@ -1,1 +1,1 @@
-Just a bunch of unrelated pages that I are useful only for me ;-)
+Just a bunch of unrelated pages that are useful only for me ;-)
